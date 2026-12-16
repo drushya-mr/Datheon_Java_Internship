@@ -1,111 +1,127 @@
-# Student Grade Management System
+# Datheon Java Internship
 
-A Java-based console application developed as part of the Datheon Java Programming Internship.
-
-## About the Project
-
-The Student Grade Management System is designed to manage student information, record subject marks, calculate academic performance, and generate formatted report cards.
-
-The application uses Object-Oriented Programming concepts and Java Collections to manage student records efficiently.
-
-## Features
-
-- Add new students with unique student IDs.
-- Record marks for different subjects.
-- Validate marks within the range of 0 to 100.
-- Calculate individual student average marks.
-- Calculate GPA using a 10-point conversion scale.
-- Calculate class average and median.
-- Generate formatted student report cards.
-- Menu-driven console interface.
+A collection of Java programming projects developed as part of the Datheon Java Internship. These projects demonstrate core Java concepts, object-oriented programming, data structures, and exception handling.
 
 ## Technologies Used
 
 - Java
-- Object-Oriented Programming (OOP)
-- ArrayList
-- HashMap
-- Collections Framework
-- Scanner
-- String.format()
+- JDK 17+
+- Visual Studio Code
+- Git and GitHub
 
-## Project Structure
+---
 
-```text
-StudentGradeManagement/
-│
-├── Student.java
-├── GradeManager.java
-├── README.md
-└── .gitignore
-```
+# Task 1 – Student Grade Management System
 
-## How to Run the Project
+## Project Overview
 
-### Prerequisites
+A console-based Java application designed to manage student information and academic grades.
 
-- Java Development Kit (JDK 17 or later)
-- Visual Studio Code or any Java-supported IDE
+## Features
 
-### Compilation
+- Add student records.
+- Store student details.
+- Manage student grades.
+- Calculate student averages.
+- Search and access student records.
+- Organize student data using ArrayList.
 
-Open the terminal in the project directory and execute:
-
-```bash
-javac Student.java GradeManager.java
-```
-
-### Execution
-
-```bash
-java GradeManager
-```
-
-## Application Menu
-
-The application provides the following options:
-
-1. Add Student
-2. Record Marks
-3. Compute Class Average & Median
-4. Generate Report Cards
-5. Exit
-
-## GPA Calculation
-
-The application uses a simple 10-point GPA conversion:
-
-```text
-GPA = Average Marks / 10
-```
-
-Note: This is a simplified conversion and not a university-specific grading formula.
-
-## Testing
-
-The application has been tested for:
-
-- Student registration.
-- Recording subject marks.
-- Invalid marks validation.
-- Class average calculation.
-- Class median calculation.
-- Report card generation.
-
-## Concepts Implemented
+## Concepts Used
 
 - Classes and Objects
 - Constructors
 - Encapsulation
-- Methods
+- Getters and Setters
 - ArrayList
-- HashMap
 - Loops and Conditional Statements
+- Methods
+
+## How to Run
+
+1. Open the `Task-1-Student-Grade-Management` folder in the terminal.
+2. Compile:
+
+   `javac *.java`
+
+3. Run:
+
+   `java GradeManager`
+
+---
+
+# Task 2 – Bank Account & ATM Simulation Engine
+
+## Project Overview
+
+A console-based banking application that simulates ATM operations using Java. It demonstrates inheritance, polymorphism, abstraction, and custom exception handling.
+
+## Features
+
+- Savings Account and Checking Account.
+- PIN authentication with a maximum of three attempts.
+- Balance inquiry.
+- Deposit and withdrawal operations.
+- Overdraft facility for Checking Accounts.
+- Interest calculation for Savings Accounts.
+- Transaction history with timestamps.
+- Custom exception handling for invalid PINs and insufficient funds.
+- Input validation.
+
+## Concepts Used
+
+- Inheritance
+- Encapsulation
+- Abstraction
+- Runtime Polymorphism
+- Method Overriding
+- ArrayList
+- LocalDateTime
+- Custom Exceptions
 - Exception Handling
-- Java Collections
 
-## Author
+## How to Run
 
-**Drushya M R**
+1. Open the `Task-2-Bank-Account-ATM` folder in the terminal.
+2. Compile:
 
-B.E. Information Science and Engineering
+   `javac *.java`
+
+3. Run:
+
+   `java ATM`
+
+## Sample Login Details
+
+- PIN: `1234`
+- Initial Balance: ₹10,000
+- Savings Interest Rate: 5%
+- Checking Overdraft Limit: ₹5,000
+
+---
+
+## Repository Structure
+
+```text
+Datheon_Java_Internship/
+│
+├── Task-1-Student-Grade-Management/
+│   ├── Student.java
+│   └── GradeManager.java
+│
+├── Task-2-Bank-Account-ATM/
+│   ├── Account.java
+│   ├── SavingsAccount.java
+│   ├── CheckingAccount.java
+│   ├── Customer.java
+│   ├── ATM.java
+│   ├── Transaction.java
+│   ├── InsufficientFundsException.java
+│   └── InvalidPINException.java
+│
+├── README.md
+└── .gitignore
+```
+
+## Note
+
+These projects are developed for educational purposes as part of Java programming practice and internship tasks. The ATM application is a simulation and does not implement production-grade banking security.
