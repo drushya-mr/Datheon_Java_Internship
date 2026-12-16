@@ -63,7 +63,7 @@ A console-based banking application that simulates ATM operations using Java. It
 - Deposit and withdrawal operations.
 - Overdraft facility for Checking Accounts.
 - Interest calculation for Savings Accounts.
-- Transaction history with timestamps.
+- Transaction history with timestamps and resulting balances.
 - Custom exception handling for invalid PINs and insufficient funds.
 - Input validation.
 
@@ -103,11 +103,9 @@ A console-based banking application that simulates ATM operations using Java. It
 
 ```text
 Datheon_Java_Internship/
-│
 ├── Task-1-Student-Grade-Management/
 │   ├── Student.java
 │   └── GradeManager.java
-│
 ├── Task-2-Bank-Account-ATM/
 │   ├── Account.java
 │   ├── SavingsAccount.java
@@ -117,7 +115,6 @@ Datheon_Java_Internship/
 │   ├── Transaction.java
 │   ├── InsufficientFundsException.java
 │   └── InvalidPINException.java
-│
 ├── README.md
 └── .gitignore
 ```
